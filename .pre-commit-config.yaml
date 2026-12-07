@@ -11,7 +11,7 @@ repos:
       - id: end-of-file-fixer
         exclude: \.(po|pot|yml|yaml)$
   - repo: https://github.com/PyCQA/autoflake
-    rev: v2.3.1
+    rev: v2.4.0
     hooks:
       - id: autoflake
   #        args:
@@ -21,17 +21,17 @@ repos:
   #          - --remove-duplicate-keys
   #          - --remove-unused-variables
   - repo: https://github.com/asottile/pyupgrade
-    rev: v3.20.0
+    rev: v3.22.0
     hooks:
       - id: pyupgrade
         exclude: \.(po|pot|yml|yaml)$
   - repo: https://github.com/PyCQA/isort
-    rev: 6.0.1
+    rev: 9.0.2
     hooks:
       - id: isort
         exclude: \.(po|pot|yml|yaml)$
   - repo: https://github.com/psf/black
-    rev: 25.1.0
+    rev: 26.10.1
     hooks:
       - id: black
         args: [ --safe, --quiet ]
@@ -87,7 +87,7 @@ repos:
         args: [ --prose-wrap=always, --print-width=88 ]
         exclude: \.(po|pot|yml|yaml)$
   - repo: https://github.com/DanielNoord/pydocstringformatter
-    rev: v0.7.5
+    rev: v1.0.0
     hooks:
       - id: pydocstringformatter
         exclude: \.(po|pot|yml|yaml)$

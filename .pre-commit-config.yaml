@@ -87,7 +87,7 @@ repos:
         args: [ --prose-wrap=always, --print-width=88 ]
         exclude: \.(po|pot|yml|yaml)$
   - repo: https://github.com/DanielNoord/pydocstringformatter
-    rev: v1.0.0
+    rev: v1.0.1
     hooks:
       - id: pydocstringformatter
         exclude: \.(po|pot|yml|yaml)$
